@@ -10,4 +10,4 @@ All pull requests with new changes will require approval from someone in the COD
 
 ## How to update CODEOWNERS
 
-The file cannot be updated manually and this is intentional. Instead it is automatically updated when merging a pull request to main. A script in the release process takes care of rewriting the CODEOWNERS file to make sure that all projects are owned by their respective owners specified in the `info.yaml` file.
+The file cannot be updated manually and this is intentional. Instead it is automatically updated when merging a pull request to main. A script in the release process takes care of rewriting the CODEOWNERS file to make sure that all projects are owned by their respective owners specified in the [`info.yaml`](https://github.com/Etimo/etimo-kubernetes/wiki/Provisioning-a-namespace-for-your-project#infoyaml) file.
