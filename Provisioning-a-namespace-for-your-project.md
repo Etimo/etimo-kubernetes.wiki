@@ -80,4 +80,5 @@ When the PR is ready you can request an approval to be able to merge the PR. The
 ## Merge
 When the PR is merged the following things will be set up:
 1. Your namespace will be created
-2. You will get a kubeconfig file sent to your `@etimo.se` email that you can use to work with the namespace in the cluster.
+2. Terraform will update infrastructure and provision any potential buckets etc
+3. You will get a kubeconfig file sent to your `@etimo.se` email that you can use to work with the namespace in the cluster.
