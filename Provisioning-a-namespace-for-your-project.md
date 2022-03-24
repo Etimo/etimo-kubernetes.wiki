@@ -1,1 +1,1 @@
-TODO
+Each project should run in its own namespace in Kubernetes. When you provision a namespace you get full access to managing that namespace through kubectl.
