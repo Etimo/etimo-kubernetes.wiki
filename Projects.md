@@ -93,7 +93,7 @@ You can create a new PR to update the project. The update can change anything in
 When merging the PR the project will be updated accordingly in Kubernetes.
 
 # Adding the same user to multiple projects
-Adding the same user to multiple projects is totally fine. What this will mean is that the user will have access to multiple namespaces in the cluster(s). The user will also be considered an owner in all of the projects it belongs to meaning they gain access to approve PRs for all the projects.
+Adding the same user to multiple projects is totally fine. What this means is that the user will have access to multiple namespaces in the cluster(s). The user will also be considered an owner in all of the projects it belongs to meaning they gain access to approve PRs for all the projects.
 
 The user will not receive a new kubeconfig file for each project. The kubeconfig file is user specific and not project specific, meaning it will only be created and sent to the user whenever it is newly created in the cluster(s).
 
