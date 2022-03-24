@@ -36,4 +36,27 @@ In a future state when we also need/use a production cluster a corresponding `pr
 All environment files use the same schema (as of now).
 
 ### `info.yaml`
-adv
+This file lists all the users that should have access to the namespace. The username is your **Github username** and must be a part of the Etimo organization. No other users are accepted.
+
+Example:
+```yaml
+owners:
+  - indrif
+```
+
+### `<environment>.yaml`
+**This schema is a work in progress at the moment and is bound to change!**
+
+This file lists the resources that you will need. At the moment there is support for the following resources:
+* S3 compatible buckets
+
+The following resources will be added later on:
+* Managed databases (postgres and possibly others)
+
+The format of the file looks like this:
+```yaml
+buckets:
+  - bucket1
+```
+
+
