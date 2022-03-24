@@ -86,3 +86,20 @@ When the PR is merged the following things will be set up:
 1. Your namespace will be created
 2. Terraform will update infrastructure and provision any potential buckets etc
 3. You will get a kubeconfig file sent to your `@etimo.se` email that you can use to work with the namespace in the cluster.
+
+# Updating a project
+You can create a new PR to update the project. The update can change anything in the project (but remember that the change always need an approval from the owners). Feel free to add or remove users in the `info.yaml` or add/remove resources in the environment files.
+
+When merging the PR the project will be updated accordingly in Kubernetes.
+
+# Adding the same user to multiple projects
+Adding the same user to multiple projects is totally fine. What this will mean is that the user will have access to multiple namespaces in the cluster(s). The user will also be considered an owner in all of the projects it belongs to meaning they gain access to approve PRs for all the projects.
+
+The user will not receive a new kubeconfig file for each project. The kubeconfig file is user specific and not project specific, meaning it will only be created and sent to the user whenever it is newly created in the cluster(s).
+
+However there could be a case where a new cluster is added, then all users will receive a new kubeconfig for that cluster.
+
+# Removing a user from a project
+Simply create a new PR where the user is removed from the `info.yaml`. The user will then have their access to that project/namespace removed.
+
+If the user does not belong to any projects anymore the user will be deleted from the cluster(s) as well.
