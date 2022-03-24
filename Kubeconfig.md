@@ -13,24 +13,24 @@ kubectl
 Example kubeconfig file:
 ```yaml
 apiVersion: v1
-clusters:
-- cluster:
-    certificate-authority-data: <certificate authority data>
-    server: https://<cluster-address>
-  name: etimo-staging
-contexts:
-- context:
-    cluster: etimo-staging
-    user: indrif
-  name: etimo-staging
+clusters:  # List of clusters
+  - cluster:  # Connection info for a cluster
+      certificate-authority-data: <certificate authority data>
+      server: https://<cluster-address>
+    name: etimo-staging  # The name of the cluster
+contexts:  
+  - context:  # A context entry
+      cluster: etimo-staging  # The cluster to use
+      user: indrif  # ...together with the user to connect with
+    name: etimo-staging  # The name of the context. Used with the --context flag (not necessary if there is only one)
 current-context: etimo-staging
 kind: Config
 preferences: {}
-users:
-- name: indrif
-  user:
-    client-certificate-data: <certifcate data>
-    client-key-data: <certificate key>
+users:  # List of users
+  - name: indrif  # Username
+    user:
+      client-certificate-data: <certifcate data>  # Certificate used when authorizing
+      client-key-data: <certificate key>
 ```
 
 # Using a kubeconfig
