@@ -44,6 +44,10 @@ owners:
   - indrif
 ```
 
+There are multiple goals with this file:
+1. It is used to create new users in the cluster
+2. It is used to protect your project from being edited by other people (using [CODEONWERS](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-code-owners))
+
 ### `<environment>.yaml`
 **This schema is a work in progress at the moment and is bound to change!**
 
