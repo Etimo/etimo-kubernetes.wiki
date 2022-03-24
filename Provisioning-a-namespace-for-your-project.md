@@ -26,10 +26,14 @@ mkdir projects/my-project
 ```
 
 Then you need to add at least two files:
-* info.yaml - describing all the participants in the project
-* staging.yaml - describing the needed resources in the staging cluster
+* `info.yaml` - describing all the participants in the project
+* `staging.yaml` - describing the needed resources in the staging cluster
 
 In a future state when we also need/use a production cluster a corresponding `production.yaml` should also be added if you intend to use separate environments for your project.
 
 **I.e. for each environment that you want your namespace in, create a file called `<environment>.yaml` in your project folder.**
 
+All environment files use the same schema (as of now).
+
+### `info.yaml`
+adv
