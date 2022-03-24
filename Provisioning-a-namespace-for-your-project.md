@@ -59,4 +59,25 @@ buckets:
   - bucket1
 ```
 
+Until all the work is finished with this feature you can leave this as empty:
+```yaml
+buckets: []
+```
 
+## Commit, push and create a PR
+Add your new project, commit it and push.
+```bash
+git add projects/my-project
+git commit -m "feat: add project my-project"
+git push
+```
+
+## The pull request
+Github workflows will run to make sure the syntax and schemas are correct. If something is wrong you can continue fixing it until you get a green light from Github.
+
+When the PR is ready you can request an approval to be able to merge the PR. The process for approving involves [CODEONWERS](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-code-owners) and you can read more about the process here.
+
+## Merge
+When the PR is merged the following things will be set up:
+1. Your namespace will be created
+2. You will get a kubeconfig file sent to your `@etimo.se` email that you can use to work with the namespace in the cluster.
