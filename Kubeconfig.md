@@ -38,14 +38,14 @@ The default config for kubectl is located in some magical places on your compute
 
 If you want to specify the kubeconfig that you want to use you simply type:
 ```
-kubectl --kubeconfig=my-kubeconfig.yaml ...
+kubectl --kubeconfig=my-kubeconfig.yaml --namespace=<your namespace> ...
 ```
 
 The kubeconfig is highly sensitive since it contains everything that is needed to connect to the cluster(s).
 
 A kubeconfig file can contain entries for multiple clusters, called "contexts". To be able to specify context you simply type for example:
 ```
-kubectl --kubeconfig=my-kubeconfig.yaml --context staging ...
+kubectl --kubeconfig=my-kubeconfig.yaml --namespace=<your namespace> --context staging ...
 ```
 
 # Kubeconfigs for Etimo Kubernetes
