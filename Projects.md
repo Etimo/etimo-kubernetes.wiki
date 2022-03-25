@@ -103,3 +103,9 @@ However there could be a case where a new cluster is added, then all users will 
 Simply create a new PR where the user is removed from the `info.yaml`. The user will then have their access to that project/namespace removed.
 
 If the user does not belong to any projects anymore the user will be deleted from the cluster(s) as well.
+
+# Removing a project
+Simply removing the project folder will result in the namespace being deleted (and potentially some users as well if they are not a part of another project).
+
+# Renaming a project
+Renaming a project is done by renaming the project folder. Please be aware that this will have the same effect as removing the project and adding another one instead.
